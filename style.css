@@ -1,0 +1,81 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Calibri', Arial, sans-serif;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+    color: black;
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+#groundMap{
+    height: 100vh;
+    width: auto;
+}
+
+.leaflet-popup-content-wrapper{
+
+    border: 1px solid black;
+}
+
+.leaflet-popup-content{
+    width: 300px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    padding: 0;
+    margin: 0;
+}
+
+.leaflet-popup-content nav{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+
+.leaflet-popup-content nav h1{
+    height: 30%;
+    width: 100%;
+    color: black;
+}
+
+.leaflet-popup-content nav h4{
+    height: 70%;
+    width: 100%;
+    color: black;
+}
+
+.leaflet-popup-content div{
+    width: 100%;
+    height: 50%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 30px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3em;
+    font-weight: 800;
+}
